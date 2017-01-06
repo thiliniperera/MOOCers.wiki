@@ -1,4 +1,4 @@
-CS 101 - Engineering'''
+CS 101 - Engineering
 week 1
 Machine code   - _bne_uCKof8
 Video id  -   i4x-Engineering-CS101-video-3f5301fa02fd4b60a541f1497eb3ff64
